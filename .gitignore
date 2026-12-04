@@ -21,6 +21,7 @@ keystore.properties
 # Android Studio / Kotlin caches
 *.hprof
 *.apk
+!releases/*.apk
 *.aab
 *.ap_
 *.dex
