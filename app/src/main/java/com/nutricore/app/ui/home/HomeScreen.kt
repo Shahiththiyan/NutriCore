@@ -210,7 +210,7 @@ fun HomeScreen(
             }
             "Meats" -> homeFoods.filter { it.category.equals("Meats", true) || "MEAT" in it.tags || it.id in setOf("sf_chicken_liver", "sf_goat_liver", "sf_beef_liver") }
             "Seafood" -> homeFoods.filter { it.category.equals("Seafood", true) || "SEAFOOD" in it.tags || it.id in setOf("sf_mathi_sardines", "sf_atlantic_salmon") }
-            "Dairy & Eggs" -> homeFoods.filter { it.category.equals("Dairy & Eggs", true) || it.id in setOf("sf_whole_eggs", "sf_fortified_milk", "sf_curd", "sf_greek_yogurt", "sf_kefir", "sf_cottage_cheese_tofu") }
+            "Dairy & Eggs" -> homeFoods.filter { it.category.equals("Dairy & Eggs", true) || it.id in setOf("sf_whole_eggs", "sf_fortified_milk", "sf_curd", "sf_greek_yogurt", "sf_kefir", "sf_cottage_cheese_tofu", "sf_paneer") }
             "Nuts & Seeds" -> homeFoods.filter {
                 it.category.equals("Seeds & Nuts", true) || it.category.equals("Nuts & Seeds", true) || "NUT_SEED" in it.tags ||
                     it.id in setOf("sf_pumpkin_seeds", "sf_flaxseeds", "sf_chia_seeds", "sf_karuppu_ellu", "sf_walnuts_almonds", "sf_vendhayam", "sf_dark_chocolate", "sf_olive_oil", "sf_karunjeeragam")

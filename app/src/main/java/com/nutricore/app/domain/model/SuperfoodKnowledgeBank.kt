@@ -1012,6 +1012,18 @@ object SuperfoodKnowledgeBank {
             portionTip = "Always boil, steam, or roast with skin on instead of deep-frying into fries or chips.",
             extraMicronutrients = listOf("Potassium (620mg!)", "Vitamin C (29mg)", "Vitamin B6 (0.4mg)", "Magnesium (34mg)", "Resistant Starch")
         ),
+        "super_paneer" to SuperfoodRichInfo(
+            group = SuperfoodBrowseGroup.DAIRY_EGGS,
+            benefits = listOf(
+                "Delivers 18.3g complete slow-digesting casein protein per 100g — ideal for vegetarian muscle repair and overnight fullness.",
+                "Calcium powerhouse (480mg — nearly half your daily goal!) plus 2.7mg bioavailable Zinc and 0.8mcg Vitamin B12.",
+                "Virtually zero carbohydrates (1.2g) with a very Low GI, keeping blood sugar flat after meals."
+            ),
+            bestTimeToEat = "Lunch or dinner protein anchor (slow-digesting casein also prevents late-night hunger!).",
+            smartPairing = "Pan-sear cubes lightly with spinach, tomatoes, turmeric, and cracked black pepper — avoid deep-frying.",
+            portionTip = "Choose fresh low-fat or toned-milk paneer if managing LDL cholesterol or calorie targets; stick to 75–100g per meal.",
+            extraMicronutrients = listOf("Calcium (480mg!)", "Complete Casein Protein", "Zinc (2.7mg)", "Vitamin B12 (0.8mcg)", "Phosphorus")
+        ),
         "super_cottage_tofu" to SuperfoodRichInfo(
             group = SuperfoodBrowseGroup.DAIRY_EGGS,
             benefits = listOf(
@@ -1188,7 +1200,8 @@ object SuperfoodKnowledgeBank {
         "sf_soya" to byId["super_soya"]!!,
         "sf_strawberry" to byId["super_strawberry"]!!,
         "sf_jackfruit" to byId["super_jackfruit"]!!,
-        "sf_wood_apple" to byId["super_wood_apple"]!!
+        "sf_wood_apple" to byId["super_wood_apple"]!!,
+        "sf_paneer" to byId["super_paneer"]!!
     )
 
     private fun fallback(sf: Superfood): SuperfoodRichInfo {

@@ -76,7 +76,7 @@ class NutriCoreRepository(
         }
 
     companion object {
-        private const val CURRENT_SEED_VERSION = 17
+        private const val CURRENT_SEED_VERSION = 18
     }
 
     suspend fun ensureSeeded() {

@@ -36,6 +36,7 @@ object SmartSearchMatcher {
         setOf("muttai", "mutta", "egg", "eggs"),
         setOf("kozhi", "koli", "chicken"),
         setOf("thayir", "curd", "yogurt", "yoghurt"),
+        setOf("paneer", "panner", "cottage cheese"),
         setOf("sothi", "sodhi", "stew"),
         setOf("sambol", "sambal", "thogayal", "thuvaiyal", "chutney"),
         setOf("sambar", "sambhar", "kuzhambu", "kulambu"),

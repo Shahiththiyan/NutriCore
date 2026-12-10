@@ -13848,5 +13848,59 @@
     "image_asset": "sf_wood_apple.webp",
     "is_superfood": true,
     "abroad_swap": "Wood Apple"
+  },
+  {
+    "id": "sf_paneer",
+    "name": "Paneer",
+    "tamil_name": "Paneer",
+    "english_name": "Paneer",
+    "category": "Dairy & Eggs",
+    "serving_label": "100g cubes",
+    "serving_grams": 100.0,
+    "calories_per_serving": 265.0,
+    "protein_g": 18.3,
+    "carbs_g": 1.2,
+    "fiber_g": 0.0,
+    "fat_g": 20.8,
+    "saturated_fat_g": 12.8,
+    "cholesterol_mg": 60.0,
+    "iron_mg": 0.2,
+    "calcium_mg": 480.0,
+    "magnesium_mg": 28.0,
+    "zinc_mg": 2.7,
+    "potassium_mg": 100.0,
+    "vitamin_c_mg": 0.0,
+    "vitamin_b12_mcg": 0.8,
+    "vitamin_d_mcg": 0.2,
+    "glycemic_index": "LOW",
+    "diet_type": "PURE_VEG",
+    "regions": [
+      "INDIAN_TAMIL",
+      "SRILANKAN_TAMIL",
+      "DIASPORA"
+    ],
+    "tags": [
+      "HIGH_PROTEIN",
+      "CALCIUM_RICH",
+      "ZINC_RICH",
+      "B12_RICH",
+      "LOW_GI"
+    ],
+    "meal_slots": [
+      "LUNCH",
+      "DINNER",
+      "SNACK"
+    ],
+    "search_aliases": [
+      "paneer",
+      "panner",
+      "indian cottage cheese",
+      "malai paneer",
+      "cheese cubes"
+    ],
+    "image_asset": "sf_paneer.webp",
+    "is_superfood": true,
+    "abroad_swap": "Fresh Indian Paneer or Firm Pressed Cottage Cheese",
+    "notes": "Rich complete vegetarian casein protein (18.3g) and high bioavailable calcium (480mg) per 100g."
   }
 ]

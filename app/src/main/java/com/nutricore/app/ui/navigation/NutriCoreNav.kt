@@ -262,6 +262,7 @@ fun NutriCoreRoot(viewModel: MainViewModel) {
                         viewModel.updateProfile(updated)
                         navController.popBackStack()
                     },
+                    onThemeModeChange = { mode -> viewModel.setThemeMode(mode) },
                     onExportBackupJson = { viewModel.exportBackupJson() },
                     onImportBackupJson = { raw -> viewModel.importBackupJson(raw) },
                     onNotify = { msg -> viewModel.emitToast(msg) },

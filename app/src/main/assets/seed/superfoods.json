@@ -3475,5 +3475,47 @@
     "saturated_fat_g": 0.5,
     "potassium_mg": 600.0,
     "vitamin_c_mg": 15.0
+  },
+  {
+    "id": "super_paneer",
+    "food_id": "sf_paneer",
+    "name": "Paneer",
+    "tamil_name": "Paneer",
+    "english_name": "Paneer",
+    "tagline": "Complete vegetarian casein protein & 480mg bone-building calcium per 100g.",
+    "serving_label": "100g cubes",
+    "key_nutrients": [
+      "18.3g Protein",
+      "480mg Calcium",
+      "2.7mg Zinc",
+      "0.8mcg B12"
+    ],
+    "goal_tags": [
+      "MUSCLE_GAIN",
+      "DAILY_BALANCED",
+      "DIABETES_CONTROL"
+    ],
+    "diet_type": "PURE_VEG",
+    "regions": [
+      "INDIAN_TAMIL",
+      "SRILANKAN_TAMIL",
+      "DIASPORA"
+    ],
+    "how_to_use_tamil": "Pan-sear or grill cubes with turmeric, pepper, and spinach or vegetables.",
+    "abroad_tip": "Fresh Indian paneer or homemade lemon-curdled milk paneer.",
+    "grocery_category": "PROTEINS",
+    "image_asset": "sf_paneer.webp",
+    "calories": 265.0,
+    "protein_g": 18.3,
+    "fiber_g": 0.0,
+    "iron_mg": 0.2,
+    "calcium_mg": 480.0,
+    "magnesium_mg": 28.0,
+    "zinc_mg": 2.7,
+    "potassium_mg": 100.0,
+    "vitamin_c_mg": 0.0,
+    "vitamin_b12_mcg": 0.8,
+    "vitamin_d_mcg": 0.2,
+    "saturated_fat_g": 12.8
   }
 ]

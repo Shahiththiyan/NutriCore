@@ -16,6 +16,7 @@ import com.nutricore.app.domain.model.NutrientGap
 import com.nutricore.app.domain.model.NutrientSnapshot
 import com.nutricore.app.domain.model.NutritionTargets
 import com.nutricore.app.domain.model.Superfood
+import com.nutricore.app.domain.model.ThemeMode
 import com.nutricore.app.domain.model.UserProfile
 import com.nutricore.app.domain.model.WeeklyAverageSummary
 import kotlinx.coroutines.Dispatchers
@@ -203,6 +204,12 @@ class MainViewModel(private val repo: NutriCoreRepository) : ViewModel() {
         viewModelScope.launch {
             repo.saveProfile(profile)
             _toastMessages.tryEmit("Profile saved & daily targets updated offline!")
+        }
+    }
+
+    fun setThemeMode(mode: ThemeMode) {
+        viewModelScope.launch {
+            repo.setThemeMode(mode)
         }
     }
 

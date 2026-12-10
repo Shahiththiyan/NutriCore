@@ -78,6 +78,7 @@ import kotlin.math.roundToInt
 fun ProfileScreen(
     profile: UserProfile,
     onSave: (UserProfile) -> Unit,
+    onThemeModeChange: (ThemeMode) -> Unit,
     onExportBackupJson: suspend () -> String,
     onImportBackupJson: (String) -> Unit,
     onNotify: (String) -> Unit,
@@ -86,17 +87,17 @@ fun ProfileScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
-    var name by remember(profile) { mutableStateOf(profile.name) }
-    var age by remember(profile) { mutableFloatStateOf(profile.age.toFloat()) }
-    var sex by remember(profile) { mutableStateOf(profile.sex) }
-    var heightCm by remember(profile) { mutableFloatStateOf(profile.heightCm) }
-    var weightKg by remember(profile) { mutableFloatStateOf(profile.weightKg) }
-    var activityLevel by remember(profile) { mutableStateOf(profile.activityLevel) }
-    var primaryGoal by remember(profile) { mutableStateOf(profile.primaryGoal) }
-    var selectedGoals by remember(profile) { mutableStateOf(profile.selectedGoals) }
-    var dietaryMode by remember(profile) { mutableStateOf(profile.dietaryMode) }
-    var region by remember(profile) { mutableStateOf(profile.regionPreference) }
-    var themeMode by remember(profile) { mutableStateOf(profile.themeMode) }
+    var name by remember { mutableStateOf(profile.name) }
+    var age by remember { mutableFloatStateOf(profile.age.toFloat()) }
+    var sex by remember { mutableStateOf(profile.sex) }
+    var heightCm by remember { mutableFloatStateOf(profile.heightCm) }
+    var weightKg by remember { mutableFloatStateOf(profile.weightKg) }
+    var activityLevel by remember { mutableStateOf(profile.activityLevel) }
+    var primaryGoal by remember { mutableStateOf(profile.primaryGoal) }
+    var selectedGoals by remember { mutableStateOf(profile.selectedGoals) }
+    var dietaryMode by remember { mutableStateOf(profile.dietaryMode) }
+    var region by remember { mutableStateOf(profile.regionPreference) }
+    var themeMode by remember(profile.themeMode) { mutableStateOf(profile.themeMode) }
     var motivationEnabled by remember {
         mutableStateOf(
             HealthyMotivationScheduler.isEnabled(context) &&
@@ -226,7 +227,7 @@ fun ProfileScreen(
             }
         }
 
-        // Appearance Theme Toggle
+        // Appearance Theme Toggle (applies immediately on tap)
         item {
             Text("App Theme", style = MaterialTheme.typography.titleMedium)
             Spacer(modifier = Modifier.height(6.dp))
@@ -234,7 +235,10 @@ fun ProfileScreen(
                 ThemeMode.entries.forEach { mode ->
                     FilterChip(
                         selected = themeMode == mode,
-                        onClick = { themeMode = mode },
+                        onClick = {
+                            themeMode = mode
+                            onThemeModeChange(mode)
+                        },
                         label = { Text(mode.label) },
                         modifier = Modifier.weight(1f)
                     )

@@ -67,8 +67,7 @@ class UserPreferencesStore(private val context: Context) {
             regionPreference = region,
             onboardingCompleted = prefs[Keys.ONBOARDING_COMPLETED] ?: false,
             themeMode = prefs[Keys.THEME_MODE]?.let { stored ->
-                val parsed = runCatching { ThemeMode.valueOf(stored) }.getOrNull()
-                if (parsed == ThemeMode.DARK) ThemeMode.DARK else ThemeMode.LIGHT
+                runCatching { ThemeMode.valueOf(stored) }.getOrNull()
             } ?: ThemeMode.LIGHT,
             abroadSubstitutionsEnabled = prefs[Keys.ABROAD_SUBSTITUTIONS]
                 ?: (region == RegionPreference.DIASPORA)
